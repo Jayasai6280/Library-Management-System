@@ -1,0 +1,11 @@
+Book_ID,Title,Author,Category,Available_Copies
+101,Python Basics,John Smith,Programming,5
+102,Data Science Handbook,Mark Lee,Data Science,3
+103,Machine Learning Guide,Sarah Wilson,AI,4
+104,Deep Learning Basics,David Brown,AI,2
+105,Statistics for Beginners,Emily Davis,Mathematics,6
+106,Python for Data Analysis,John Smith,Data Science,3
+107,Database Management,Robert Green,Database,4
+108,Artificial Intelligence,Michael Clark,AI,2
+109,Linear Algebra,James White,Mathematics,5
+110,Web Development,Anna Taylor,Programming,3
